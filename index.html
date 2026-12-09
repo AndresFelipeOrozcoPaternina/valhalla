@@ -1,0 +1,275 @@
+<!doctype html>
+<html class="font-sans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valhalla</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: {
+        preflight: false,
+      },
+      theme: {
+        extend: {
+          colors: {
+            bg: '#0D121C',
+            surface: '#1C2333',
+            footer: '#1E293B',
+            accent: '#D6F98A',
+            text: '#FFFFFF',
+            muted: '#8A93A6',
+            'on-accent': '#0D121C',
+            error: '#FF6B6B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            pill: '999px',
+            card: '24px',
+          },
+        },
+      },
+    };
+  </script>
+
+</head>
+<body class="bg-bg font-sans">
+  <header id="Home" class="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-5 md:px-10 lg:px-12">
+    <a href="#home" class="text-text text-2xl font-bold no-underline">Valhalla</a>
+
+    <details class="lg:hidden">
+      <summary class="text-text cursor-pointer list-none text-2xl select-none">☰</summary>
+      
+      <nav class="bg-bg absolute top-full left-0 z-50 flex w-full flex-col gap-4 px-5 py-5 shadow-md">
+        <a href="#home" class="text-text no-underline">Home</a>
+        <a href="#about" class="text-text no-underline">About Us</a>
+        <a href="#service" class="text-text no-underline">Service</a>
+        <a href="#testimonials" class="text-text no-underline">Testimonials</a>
+        <a href="#pricing" class="text-text no-underline">Pricing</a>
+      </nav>
+    </details>
+
+    <nav class="hidden gap-7 lg:flex ">
+      
+        <a href="#home" class="text-text flex gap-3 items-center no-underline">Home</a>
+        <a href="#about" class="text-text flex gap-3 items-center no-underline">About Us</a>
+        <a href="#service" class="text-text flex gap-3 items-center no-underline">Service</a>
+        <a href="#testimonials" class="text-text flex gap-3 items-center no-underline">Testimonials</a>
+        <a href="#pricing" class="text-text flex gap-3 items-center no-underline">Pricing</a>
+    </nav>
+  </header>
+
+  <main>
+   
+    <section id="home" class="hero flex flex-col items-center justify-center px-5 py-10 text-center lg:py-14">
+      <h1 class="m-0 max-w-4xl text-3xl font-bold leading-tight text-text sm:text-5xl lg:text-6xl">
+        Soluciones inteligentes para hacer crecer <br>
+        tu negocio en línea
+      </h1>
+      <p class="mt-5 mb-8 max-w-xl text-sm leading-relaxed text-muted md:text-base">
+        Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+        ayudamos a lanzar software confiable.
+      </p>
+
+      <div>
+        <label for="hero-email"></label>
+        <input id="hero-email" name="email" type="email" placeholder="example@gmail.com" class="rounded-pill border border-solid border-muted bg-transparent px-5 py-2 font-sans text-text" required>
+        <button type="button" class="bg-accent rounded-pill border-0 px-6 py-2 font-sans font-bold">Suscribirme</button>
+      </div>
+    </section>
+
+    
+    <section id="about" class="px-5 py-8 md:px-10 lg:py-10">
+      <div class="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+        <div>
+          <span class="inline-block rounded-pill bg-accent/15 px-4 py-1 text-xs font-bold text-accent">NOSOTROS</span>
+          <h2 class="my-4 text-2xl font-bold leading-tight text-text sm:text-3xl md:text-4xl">El mejor lugar para auditar tu software</h2>
+          <p class="text-sm leading-relaxed text-muted md:text-base">
+            Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+            concretos para corregir.
+          </p>
+          <a href="#service" class="mt-6 inline-flex items-center rounded-pill border-0 bg-accent px-6 py-2 text-on-accent no-underline">Conoce más →</a>
+        </div>
+        <div>
+          <img src="./assets/img/programando.jpg" width="600" height="400" alt="Programador" class="block h-auto w-full rounded-card object-cover">
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="service" class="px-5 py-8 md:px-10 lg:py-10">
+    <div class="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
+      <div>
+         <span class="inline-block rounded-pill bg-accent/15 px-4 py-1 text-xs font-bold text-accent">SERVICIOS</span>
+        <h2 class="my-4 text-2xl font-bold leading-tight text-text sm:text-3xl md:text-4xl">Acompañamos a equipos en toda Latinoamérica</h2>
+        <p class="text-sm leading-relaxed text-muted md:text-base">
+          Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+          mientras crecen.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <article class="flex items-start gap-4">
+          <img src="./assets/img/icons/co.svg" width="48" height="48" alt="Publicación" class="box-border h-12 w-12 shrink-0 rounded-full bg-accent p-2.5 object-contain">
+          <div>
+            <h3 class="m-0 mb-1 text-lg font-bold text-text md:text-xl">Publicación</h3>
+            <p class="m-0 text-sm leading-relaxed text-muted md:text-base">
+              Planea, revisa y publica cada versión con controles de calidad
+              automáticos.
+            </p>
+          </div>
+        </article>
+
+        <article class="flex items-start gap-4">
+          <img src="./assets/img/icons/ke.svg" width="48" height="48" alt="Analítica" class="box-border h-12 w-12 shrink-0 rounded-full bg-accent p-2.5 object-contain">
+          <div>
+            <h3 class="m-0 mb-1 text-lg font-bold text-text md:text-xl">Analítica</h3>
+            <p class="m-0 text-sm leading-relaxed text-muted md:text-base">
+              Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.
+            </p>
+          </div>
+        </article>
+
+        <article class="flex items-start gap-4">
+          <img src="./assets/img/icons/pe.svg" width="48" height="48" alt="Acompañamiento" class="box-border h-12 w-12 shrink-0 rounded-full bg-accent p-2.5 object-contain">
+          <div>
+            <h3 class="m-0 mb-1 text-lg font-bold text-text md:text-xl">Acompañamiento</h3>
+            <p class="m-0 text-sm leading-relaxed text-muted md:text-base">
+              Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>     
+    </section>
+
+    <section id="faq" class="px-5 py-8 md:px-10 lg:py-10">
+      <div class="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+        <div class="flex flex-col gap-4">
+          <details class="border-0 border-b border-solid border-muted/30 pb-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-text font-medium">
+              ¿Cómo me registro en el servicio?
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-accent text-on-accent font-bold">+</span>
+            </summary>
+            <p class="mt-2 text-sm text-muted">
+              Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+            </p>
+          </details>
+
+          <details class="border-0 border-b border-solid border-muted/30 pb-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-text font-medium">
+              ¿Qué debo preparar antes de empezar?
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-accent text-on-accent font-bold">+</span>
+            </summary>
+            <p class="mt-2 text-sm text-muted">
+              Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+            </p>
+          </details>
+
+          <details class="border-0 border-b border-solid border-muted/30 pb-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between text-text font-medium">
+              ¿Mi empresa necesita un equipo técnico propio?
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-accent text-on-accent font-bold">+</span>
+            </summary>
+            <p class="mt-2 text-sm text-muted">
+              No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+            </p>
+          </details>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-bold text-text sm:text-3xl md:text-4xl">¿Cómo podemos ayudarte?</h2>
+          <p class="my-4 text-sm text-muted md:text-base">
+            Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+          </p>
+
+          <div class="flex flex-wrap gap-3">
+            <label for="otro-email"></label>
+            <input id="otro-email" name="email" type="email" placeholder="example@gmail.com" class="rounded-pill border border-solid border-muted bg-transparent px-5 py-2 font-sans text-text" required>
+            <button type="button" class="bg-accent text-on-accent rounded-pill border-0 px-6 py-2 font-sans font-bold">Suscribirme</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="testimonials" class="px-5 py-8 md:px-10 lg:py-10">
+     <div class="mx-auto max-w-7xl">
+        <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+           <span class="inline-block rounded-pill bg-accent/15 px-4 py-1 text-xs font-bold text-accent">TESTIMONIOS</span>
+            <h2 class="mt-4 mb-0 text-3xl font-bold text-text md:text-4xl">Lo que dicen nuestros clientes</h2>
+          </div>
+
+         <div class="flex gap-3">
+            <button type="button" class="h-11 w-11 cursor-pointer rounded-full border-0 bg-surface font-sans text-lg text-text hover:bg-accent hover:text-on-accent">←</button>
+            <button type="button" class="h-11 w-11 cursor-pointer rounded-full border-0 bg-surface font-sans text-lg text-text hover:bg-accent hover:text-on-accent">→</button>
+         </div>
+        </div>
+
+       <div class="flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4">
+         <article class="group box-border w-[85%] shrink-0 snap-start rounded-card bg-surface p-6 text-text transition-colors hover:bg-accent hover:text-on-accent sm:w-[380px] md:w-[420px]">
+            <div class="mb-4 flex items-center gap-4">
+              <img src="./assets/img/icons/cr7.jpeg" alt="#" class="h-14 w-14 shrink-0 rounded-full bg-muted/20 object-cover">
+              <div>
+                <h3 class="m-0 text-base font-bold">Amelia Ortiz</h3>
+                <p class="m-0 text-xs text-muted group-hover:text-on-accent">Gerente general</p>
+              </div>
+            </div>
+            <p class="m-0 text-sm text-muted group-hover:text-on-accent">
+              Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.
+            </p>
+          </article>
+
+          <article class="group box-border w-[85%] shrink-0 snap-start rounded-card bg-surface p-6 text-text transition-colors hover:bg-accent hover:text-on-accent sm:w-[380px] md:w-[420px]">
+           <div class="mb-4 flex items-center gap-4">
+              <img src="./assets/img/icons/messi.jpeg" alt="#" class="h-14 w-14 shrink-0 rounded-full bg-muted/20 object-cover">
+              <div>
+                <h3 class="m-0 text-base font-bold">Jacobo Restrepo</h3>
+                <p class="m-0 text-xs text-muted group-hover:text-on-accent">CTO</p>
+              </div>
+            </div>
+            <p class="m-0 text-sm text-muted group-hover:text-on-accent">
+              Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.
+            </p>
+         </article>
+
+         <article class="group box-border w-[85%] shrink-0 snap-start rounded-card bg-surface p-6 text-text transition-colors hover:bg-accent hover:text-on-accent sm:w-[380px] md:w-[420px]">
+            <div class="mb-4 flex items-center gap-4">
+              <img src="./assets/img/icons/ney.jpeg" alt="#" class="h-14 w-14 shrink-0 rounded-full bg-muted/20 object-cover">
+              <div>
+                <h3 class="m-0 text-base font-bold">Mariana Quintero</h3>
+                <p class="m-0 text-xs text-muted group-hover:text-on-accent">Líder de producto</p>
+              </div>
+            </div>
+           <p class="m-0 text-sm text-muted group-hover:text-on-accent">
+              Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.
+            </p>
+          </article>
+       </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-footer">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-6 md:px-10 lg:px-12">
+      <p class="m-0 text-sm text-muted">© 2026 Valhalla. Todos los derechos reservados.</p>
+
+      <nav class="flex gap-7">
+        <a href="#terms" class="text-sm text-text no-underline hover:text-accent">Terms of use</a>
+        <a href="#privacy" class="text-sm text-text no-underline hover:text-accent">Privacy policy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
