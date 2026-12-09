@@ -45,6 +45,7 @@
 <body class="bg-bg">
   <header id="Home" class="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-5 md:px-10 lg:px-12">
     <a href="#home" class="text-text text-2xl font-bold no-underline">Valhalla</a>
+
     <details class="lg:hidden">
       <summary class="text-text cursor-pointer list-none text-2xl select-none">☰</summary>
       
@@ -69,22 +70,23 @@
 
   <main>
    
-    <section id="home">
-      <h1>Soluciones inteligentes para hacer crecer <br/> tu negocio en
+    <section id="home" class="hero min-h-[45vh] flex flex-col items-center justify-center px-5 py-16 lg:py-24">
+      <h1 class="text-text flex">Soluciones inteligentes para hacer crecer <br> tu negocio en
         línea</h1>
-      <p>
+      <p class="text-muted">
          Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
          ayudamos a lanzar software confiable.
       </p>
       
+      <div>
         <label for="hero-email"></label>
-        <input id="hero-email" name="email" type="email" placeholder="example@gmail.com" required>
-        <button type="submit">Suscribirme.</button>
-     
+        <input id="hero-email" name="email" type="email" placeholder="example@gmail.com" class="text-on-accent rounded-pill border-0 px-6 py-2" required>
+        <button type="submit" class="bg-accent text-on-accent rounded-pill border-0 px-6 py-2">Suscribirme.</button>
+     </div>
     </section>
 
     
-    <section id="about">
+    <section id="about" class=" min-h-[50vh] px-5 py-12 md:px-10 lg:py-16 ">
       <div>
         <h2>El mejor lugar para auditar tu software</h2>
         <p>
