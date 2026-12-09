@@ -1,6 +1,11 @@
 # Valhalla
 
+## IMPORTANTE
+
+Subi los cambios en otro git que no es el mio, El mio es AndresFelipeOrozcoPaternina
+
 ## Modo de trabajo
+
 
 Elegi Tailwind por la facilidad de poner los estilos, y ademas de no tener que usar un styles.css, si no que fue directamente en el index 
 
