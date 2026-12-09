@@ -33,7 +33,7 @@ El trabajo se hizo por Tailwind v3.14.17, se instalo por medio de CDN, por esto 
       theme: {
         extend: {
           colors: {
-            clifford: '#da373d',
+            
           }
         }
       }
@@ -48,3 +48,7 @@ El trabajo se hizo por Tailwind v3.14.17, se instalo por medio de CDN, por esto 
 </html>
 
 ```
+
+## Solucion 1 - NavBar
+
+Por la metolodogia del proyecto se hizo el mobile first por medio de details y summary con un lg:hidden que hace que desaparezca este cunado no se este utilizando 

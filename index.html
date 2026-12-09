@@ -42,16 +42,28 @@
   </script>
 
 </head>
-<body>
-  <header id="Home">
-    <a href="#home">Valhalla</a>
-    <nav aria-label="Main navigation">
+<body class="bg-bg">
+  <header id="Home" class="relative mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-5 md:px-10 lg:px-12">
+    <a href="#home" class="text-text text-2xl font-bold no-underline">Valhalla</a>
+    <details class="lg:hidden">
+      <summary class="text-text cursor-pointer list-none text-2xl select-none">☰</summary>
       
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#service">Service</a>
-        <a href="#testimonials">Testimonials</a>
-        <a href="#pricing">Pricing</a>
+      <nav class="bg-bg absolute top-full left-0 z-50 flex w-full flex-col gap-4 px-5 py-5 shadow-md">
+        <a href="#home" class="text-text no-underline">Home</a>
+        <a href="#about" class="text-text no-underline">About Us</a>
+        <a href="#service" class="text-text no-underline">Service</a>
+        <a href="#testimonials" class="text-text no-underline">Testimonials</a>
+        <a href="#pricing" class="text-text no-underline">Pricing</a>
+      </nav>
+    </details>
+
+    <nav class="hidden gap-7 lg:flex ">
+      
+        <a href="#home" class="text-text flex gap-3 items-center no-underline">Home</a>
+        <a href="#about" class="text-text flex gap-3 items-center no-underline">About Us</a>
+        <a href="#service" class="text-text flex gap-3 items-center no-underline">Service</a>
+        <a href="#testimonials" class="text-text flex gap-3 items-center no-underline">Testimonials</a>
+        <a href="#pricing" class="text-text flex gap-3 items-center no-underline">Pricing</a>
     </nav>
   </header>
 
