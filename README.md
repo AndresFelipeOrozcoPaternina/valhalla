@@ -2,6 +2,8 @@
 
 ## Modo de trabajo
 
+Elegi Tailwind por la facilidad de poner los estilos, y ademas de no tener que usar un styles.css, si no que fue directamente en el index 
+
 El trabajo se hizo por Tailwind v3.14.17, se instalo por medio de CDN, por esto se declara los valores en el mismo index.html
 
 ```
@@ -56,3 +58,16 @@ Por la metolodogia del proyecto se hizo el mobile first por medio de details y s
 ## Solucion 2 - Servicios y Nosotros
 
 Para poder dividir el apartado en dos utilice md:grid-cols-2 esto para que se pueda dividir y cuando se en movil se ponga todo en una columna
+
+## Solucion 3 - Testimonios 
+
+Para poder cambiar el color a poner el cursol encima, utilice hover para poder que se cambia este
+
+## Capturas
+
+### Vista móvil
+![Vista móvil](./assets/img/Screenshot%20From%202026-12-09%2017-14-23.png)
+
+### Vista de escritorio
+![Vista de escritorio](./assets/img/Screenshot%20From%202026-12-09%2017-14-52.png)
+

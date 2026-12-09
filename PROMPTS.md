@@ -6,4 +6,6 @@ PROMP
 
 3. Como puedo hacer que en testimonios se puedan desplazar las imagenes, explicame paso a paso y que debo hacer para tener ese efecto 
 
-4. Revisa todo el codigo y dime que me puede faltar o que puedo mejorar, algo que no funciona o que errores puedo tener
+4. Revisa todo el codigo y dime que me puede faltar o que puedo mejorar, algo que no funciona o que errores puedo tener.
+
+5. Cambia porfavor el py de las section para que la distancia no se vea tan drastica 
