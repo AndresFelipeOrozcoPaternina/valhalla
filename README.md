@@ -76,3 +76,6 @@ Para poder cambiar el color a poner el cursol encima, utilice hover para poder q
 ### Vista de escritorio
 ![Vista de escritorio](./assets/img/Screenshot%20From%202026-12-09%2017-14-52.png)
 
+### Validación W3C
+![Validación W3C](./assets/img/Screenshot%20From%202026-12-09%2017-53-43.png)
+
