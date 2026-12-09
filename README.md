@@ -52,3 +52,7 @@ El trabajo se hizo por Tailwind v3.14.17, se instalo por medio de CDN, por esto 
 ## Solucion 1 - NavBar
 
 Por la metolodogia del proyecto se hizo el mobile first por medio de details y summary con un lg:hidden que hace que desaparezca este cunado no se este utilizando 
+
+## Solucion 2 - Servicios y Nosotros
+
+Para poder dividir el apartado en dos utilice md:grid-cols-2 esto para que se pueda dividir y cuando se en movil se ponga todo en una columna
