@@ -41,22 +41,172 @@
     };
   </script>
 
-  <style>
-    :root {
-      --color-bg: #0D121C;
-      --color-surface: #1C2333;
-      --color-footer: #1E293B;
-      --color-accent: #D6F98A;
-      --color-text: #FFFFFF;
-      --color-muted: #8A93A6;
-      --color-on-accent: #0D121C;
-      --color-error: #FF6B6B;
-    }
-  </style>
 </head>
-<body class="bg-bg text-text font-sans">
-  <h1 class="text-3xl font-bold underline">
+<body>
+  <header id="Home">
+    <a href="#home">Valhalla</a>
+    <nav aria-label="Main navigation">
+      
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#service">Service</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+    </nav>
+  </header>
+
+  <main>
+   
+    <section id="home">
+      <h1>Soluciones inteligentes para hacer crecer <br/> tu negocio en
+        línea</h1>
+      <p>
+         Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+         ayudamos a lanzar software confiable.
+      </p>
+      
+        <label for="hero-email"></label>
+        <input id="hero-email" name="email" type="email" placeholder="example@gmail.com" required>
+        <button type="submit">Suscribirme.</button>
+     
+    </section>
+
     
-  </h1>
+    <section id="about">
+      <div>
+        <h2>El mejor lugar para auditar tu software</h2>
+        <p>
+          Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+            concretos para corregir.
+        </p>
+        <a href="#service">Conoce más →</a>
+      </div>
+      <div>
+        <img src="./img/programando.jpg" alt="Programador">
+      </div>
+    </section>
+
+   
+    <section id="service">
+      <div>
+        
+        <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+        <p>
+          Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+          mientras crecen.
+        </p>
+      </div>
+
+      <div>
+        <article>
+          <h3>Publicación</h3>
+          <p>
+            Planea, revisa y publica cada versión con controles de calidad
+            automáticos.
+          </p>
+        </article>
+
+        <article>
+          <h3>Analítica</h3>
+          <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+        </article>
+
+        <article>
+          <h3>Acompañamiento</h3>
+          <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ & Newsletter -->
+    <section id="faq">
+      <div>
+        <details>
+          <summary>¿Cómo me registro en el servicio? </summary>
+          <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+        </details>
+
+        <details>
+          <summary>¿Qué debo preparar antes de empezar? </summary>
+          <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+        </details>
+
+        <details>
+          <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+          <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+        </details>
+      </div>
+
+      <div>
+        <h2>¿Cómo podemos ayudarte?</h2>
+        <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+
+          <label for="newsletter-email"></label>
+          <input id="newsletter-email" name="email" type="email" placeholder="example@gmail.com" required>
+          <button type="submit">Suscribirme</button>
+
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <div>
+        <div>
+          
+          <h2>Lo que dicen nuestros clientes</h2>
+        </div>
+        <div>
+          <button type="button" aria-label="Previous testimonial">←</button>
+          <button type="button" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+
+      <div>
+        <article>
+          <img src="./assets/amelia-joseph.jpg" alt="Amelia Joseph">
+          <div>
+            <h3>Amelia Ortiz</h3>
+            <p>Gerente general </p>
+          </div>
+          <p>
+            Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.
+        </article>
+
+        <article>
+          <img src="./assets/jacob-joshua-1.jpg" alt="Jacob Joshua">
+          <div>
+            <h3>Jacobo Restrepo</h3>
+            <p>CTO</p>
+          </div>
+          <p>
+            Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.
+          </p>
+        </article>
+
+        <article>
+          <img src="./assets/jacob-joshua-2.jpg" alt="Jacob Joshua">
+          <div>
+            <h3>Mariana Quintero</h3>
+            <p>Líder de producto</p>
+          </div>
+          <p>
+            Por fin un reporte técnico que todo el equipo
+            entiende. Las prioridades quedaron claras desde el día uno
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Valhalla. Todos los derechos reservados."</p>
+    <nav aria-label="Legal navigation">
+      <ul>
+        <li><a href="#terms">Terms of use</a></li>
+        <li><a href="#privacy">Privacy policy</a></li>
+      </ul>
+    </nav>
+  </footer>
 </body>
 </html>
